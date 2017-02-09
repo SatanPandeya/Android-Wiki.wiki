@@ -15,24 +15,13 @@ Dependencies are bad because they decrease reuse.
 ### Step 1
 We need to modify the project's **build.gradle** file as shown:
 
-    // Top-level build file where you can add configuration options common to all sub-projects/modules.
-
-    buildscript {
-        repositories {
-            jcenter()
-        }
        dependencies {
-        classpath 'com.android.tools.build:gradle:2.2.3'
-
-        // the latest version of the android-apt plugin
-
+         // the latest version of the android-apt plugin
         classpath 'com.neenbedankt.gradle.plugins:android-apt:1.8'
 
         // NOTE: Do not place your application dependencies here; they belong
         // in the individual module build.gradle files
        }
-     }
-
     
 ### Step 2
 Open **build.gradle** in project's app folder and modify as follow:
