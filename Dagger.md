@@ -25,12 +25,11 @@ We need to modify the project's **build.gradle** file as shown:
     
 ### Step 2
 Open **build.gradle** in project's app folder and modify as follow:
-
+    // add after applying plugin: 'com.android.application'  
     apply plugin: 'com.neenbedankt.android-apt'
 
     dependencies{
         // apt command comes from the android-apt plugin
-      
         compile 'com.google.dagger:dagger:2.0.2'
         apt 'com.google.dagger:dagger-compiler:2.0.2'
         provided 'org.glassfish:javax.annotation:10.0-b28'
