@@ -33,27 +33,14 @@ We need to modify the project's **build.gradle** file as shown:
        }
      }
 
-    allprojects {
-        repositories {
-            jcenter()
-            mavenCentral()
-            maven {
-                url 'https://oss.sonatype.org/content/repositories/snapshots/'
-            }
-        }
-    }
-
-    task clean(type: Delete) {
-        delete rootProject.buildDir
-    }
-
+    
 ### Step 2
 Open **build.gradle** in project's app folder and modify as follow:
 
     apply plugin: 'com.neenbedankt.android-apt'
 
     dependencies{
-    // apt command comes from the android-apt plugin
+        // apt command comes from the android-apt plugin
       
         compile 'com.google.dagger:dagger:2.0.2'
         apt 'com.google.dagger:dagger-compiler:2.0.2'
