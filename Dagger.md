@@ -23,8 +23,11 @@ We need to modify the project's **build.gradle** file as shown:
         }
        dependencies {
         classpath 'com.android.tools.build:gradle:2.2.3'
+
         // the latest version of the android-apt plugin
+
         classpath 'com.neenbedankt.gradle.plugins:android-apt:1.8'
+
         // NOTE: Do not place your application dependencies here; they belong
         // in the individual module build.gradle files
        }
@@ -51,6 +54,7 @@ Open **build.gradle** in project's app folder and modify as follow:
 
     dependencies{
     // apt command comes from the android-apt plugin
+      
         compile 'com.google.dagger:dagger:2.0.2'
         apt 'com.google.dagger:dagger-compiler:2.0.2'
         provided 'org.glassfish:javax.annotation:10.0-b28'
@@ -71,9 +75,11 @@ To implement Dagger 2:
 - Request dependencies in your dependent objects using the `@Inject` annotation.
 - Create an interface using the `@Component` annotation and add the classes with the `@Module` annotation created in the second step.
 - Create an object of the `@Component` interface to instantiate the dependent object with its dependencies.
+
 ## Example:
 This is an test example that implements the Dagger 2: [Dagger-Demo](https://github.com/SatanPandeya/Dagger-2.0-Demo)
-### References:
+
+## References:
 - https://bitbucket.org/hvisser/android-apt
 - https://code.tutsplus.com/tutorials/dependency-injection-with-dagger-2-on-android--cms-23345
 - https://www.codeproject.com/Articles/1098822/Learn-Android-MVP-Pattern-By-Example
