@@ -71,7 +71,8 @@ To implement Dagger 2:
 - Request dependencies in your dependent objects using the `@Inject` annotation.
 - Create an interface using the `@Component` annotation and add the classes with the `@Module` annotation created in the second step.
 - Create an object of the `@Component` interface to instantiate the dependent object with its dependencies.
-
+## Example:
+This is an test example that implements the Dagger 2: [Dagger-Demo](https://github.com/SatanPandeya/Dagger-2.0-Demo)
 ### References:
 - https://bitbucket.org/hvisser/android-apt
 - https://code.tutsplus.com/tutorials/dependency-injection-with-dagger-2-on-android--cms-23345
