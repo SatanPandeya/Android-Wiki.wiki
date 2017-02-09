@@ -22,6 +22,8 @@ The UI layer, displays data received from the `Presenter`, interact with user in
 ### Presenter: 
 The Presentation layer, responds to each actions performed on the UI layer, performs tasks on `Model` objects, passes the results into the `View`. 
 
+![MVP Image](http://www.goxuni.com/wp-content/uploads/2016/05/MVP1.png)
+
 ## Difference between Model-View-Presenter and Model-View-Controller
 The MVP Pattern is based on MVC pattern. The Presenter and Controller have the similar role. Both are responsible for communication between `Model` and `View`. The Controller doesn't manage the `Model` and `View` as strictly as Presenter does.
 ![MVPMVC](https://cms-assets.tutsplus.com/uploads/users/1308/posts/26162/image/MVC_MVP.png)
