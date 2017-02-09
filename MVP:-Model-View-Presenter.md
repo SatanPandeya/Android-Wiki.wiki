@@ -40,3 +40,4 @@ This is an simple implementation, for Login in an App: [Login-MVP-Test](https://
 - https://code.tutsplus.com/tutorials/an-introduction-to-model-view-presenter-on-android--cms-26162 
 - https://upday.github.io/blog/model-view-presenter/
 - http://macoscope.com/blog/model-view-presenter-architecture-in-android-applications/
+- http://www.goxuni.com/wp-content/uploads/2016/05/MVP1.png
