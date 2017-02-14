@@ -25,6 +25,7 @@ We need to modify the project's **build.gradle** file as shown:
     
 ### Step 2
 Open **build.gradle** in project's app folder and modify as follow:
+    
     // add after applying plugin: 'com.android.application'  
     apply plugin: 'com.neenbedankt.android-apt'
 
