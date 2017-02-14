@@ -31,10 +31,10 @@ Open **build.gradle** in project's app folder and modify as follow:
 
     dependencies{
         // apt command comes from the android-apt plugin
-        compile 'com.google.dagger:dagger:2.0.2'
-        apt 'com.google.dagger:dagger-compiler:2.0.2'
+        compile 'com.google.dagger:dagger:2.7'
+        apt 'com.google.dagger:dagger-compiler:2.7'
         provided 'org.glassfish:javax.annotation:10.0-b28'
-    }
+     }
 
 ## Dagger 2 API
 Dagger 2 provides number of special annotations:
