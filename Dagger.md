@@ -15,13 +15,13 @@ Dependencies are bad because they decrease reuse.
 ### Step 1
 We need to modify the project's **build.gradle** file as shown:
 
-       dependencies {
-         // the latest version of the android-apt plugin
-        classpath 'com.neenbedankt.gradle.plugins:android-apt:1.8'
+      dependencies {
+        // the latest version of the android-apt plugin
+       classpath 'com.neenbedankt.gradle.plugins:android-apt:1.8'
 
-        // NOTE: Do not place your application dependencies here; they belong
-        // in the individual module build.gradle files
-       }
+       // NOTE: Do not place your application dependencies here; they belong
+       // in the individual module build.gradle files
+      }
     
 ### Step 2
 Open **build.gradle** in project's app folder and modify as follow:
