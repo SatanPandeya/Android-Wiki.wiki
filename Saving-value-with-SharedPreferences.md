@@ -30,7 +30,7 @@ We need an editor to edit and save the changes in shared preferences.
     editor.clear();
     editor.commit(); // commit changes
 
-- `remove(“key_name”)` is used to delete that particular value.
+- `remove("key_name")` is used to delete that particular value.
 - `clear()` is used to remove all data
 
 
