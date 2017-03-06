@@ -49,3 +49,6 @@ Sign in with Slack, let the user sign in using the Slack. Slack apply the Oauth 
         }
 
 ###Webview implementation:
+
+###References
+- [Sign in with Slack](https://api.slack.com/docs/sign-in-with-slack)
