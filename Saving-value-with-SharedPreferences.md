@@ -33,6 +33,10 @@ We need an editor to edit and save the changes in shared preferences.
 - `remove("key_name")` is used to delete that particular value.
 - `clear()` is used to remove all data
 
+## Difference between Commit and Apply
+
+From [documentation](https://developer.android.com/reference/android/content/SharedPreferences.Editor.html):
+`Commit`: 
 
 ## Example
 This is simple [example](https://github.com/SatanPandeya/Shared-Preference-Demo) using Shared Preferences to save and retrieve data.
